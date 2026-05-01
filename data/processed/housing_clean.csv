@@ -1,0 +1,1001 @@
+area,bedrooms,bathrooms,location,age_years,parking,furnishing,floor,total_floors,price
+1260,2,3,JP Nagar,12,2,Furnished,3,10,9735603
+1694,2,2,Bannerghatta,1,1,Furnished,0,9,10341750
+1530,3,4,Whitefield,8,2,Furnished,6,8,12268649
+1495,4,5,Whitefield,23,2,Semi,8,16,12513950
+3492,1,2,Koramangala,7,1,Furnished,7,16,29528989
+2038,4,4,HSR Layout,6,1,Semi,4,7,15999684
+2569,1,1,Marathahalli,3,1,Unfurnished,18,20,14937527
+866,4,5,Yelahanka,17,2,Unfurnished,9,16,5057626
+1638,1,2,Indiranagar,2,2,Unfurnished,10,15,12220908
+730,1,2,Indiranagar,27,0,Semi,14,19,6039155
+1882,3,3,Whitefield,5,1,Semi,5,10,14060052
+2535,5,5,Yelahanka,11,1,Furnished,14,18,15493706
+3319,4,5,Yelahanka,11,1,Unfurnished,4,9,16691260
+530,3,4,HSR Layout,20,0,Unfurnished,18,22,4623580
+2085,4,5,Bannerghatta,27,2,Furnished,18,24,12938997
+1169,1,2,Bannerghatta,7,1,Unfurnished,9,13,6464643
+2791,5,6,JP Nagar,21,2,Semi,11,13,19741224
+1915,3,4,Koramangala,21,2,Semi,3,12,14883093
+3253,3,3,HSR Layout,0,2,Semi,17,19,23136994
+2833,4,5,HSR Layout,3,1,Unfurnished,15,24,19371642
+1615,3,3,Koramangala,20,1,Unfurnished,7,13,12974252
+1355,3,4,Yelahanka,27,0,Unfurnished,3,12,7708005
+2724,3,4,Bannerghatta,10,1,Semi,11,20,14709089
+1584,4,4,Bannerghatta,2,0,Semi,1,4,10946295
+859,2,2,Yelahanka,12,1,Unfurnished,3,4,4298625
+421,5,5,Bannerghatta,24,1,Semi,4,5,3776871
+2700,3,3,Whitefield,16,0,Furnished,2,5,21460398
+1147,2,3,HSR Layout,21,0,Unfurnished,8,13,8659336
+3304,3,3,Indiranagar,21,0,Semi,17,20,26545864
+874,3,4,Koramangala,9,2,Semi,10,19,8405971
+1482,3,3,Bannerghatta,20,2,Unfurnished,2,11,8931101
+2958,3,4,JP Nagar,11,1,Semi,1,4,20364726
+2447,1,2,Bannerghatta,14,0,Semi,8,11,13997779
+3147,3,4,Bannerghatta,20,0,Furnished,13,18,18354741
+1375,4,5,Marathahalli,9,0,Furnished,3,5,10197243
+2206,2,3,Whitefield,13,0,Semi,8,14,17394104
+589,3,4,Koramangala,12,2,Furnished,12,19,6615073
+3405,2,2,Marathahalli,4,1,Semi,17,26,23018558
+3134,3,4,Marathahalli,5,1,Semi,14,20,22491053
+3405,3,3,JP Nagar,23,0,Semi,9,12,23472128
+962,3,3,HSR Layout,1,1,Unfurnished,15,20,8098490
+2299,2,3,JP Nagar,21,1,Furnished,11,15,16832409
+1667,3,3,HSR Layout,16,1,Semi,19,24,14228314
+3279,1,2,HSR Layout,3,1,Semi,4,12,24177698
+1928,2,2,Koramangala,13,0,Furnished,1,9,16416271
+1046,1,2,Bannerghatta,9,1,Unfurnished,9,15,6162179
+2468,2,2,Koramangala,2,1,Semi,0,1,20129611
+3288,3,4,Whitefield,24,1,Unfurnished,6,14,24320199
+2614,3,4,HSR Layout,2,2,Furnished,16,24,20576540
+1697,3,4,Marathahalli,14,1,Furnished,15,17,11915824
+2835,2,3,Bannerghatta,5,1,Semi,2,6,18071288
+1000,4,4,Indiranagar,16,1,Semi,13,15,9483701
+2763,3,4,Whitefield,11,1,Semi,9,13,20352402
+2461,2,2,Koramangala,21,1,Furnished,6,13,22862164
+641,4,4,JP Nagar,19,1,Semi,16,25,5361579
+2441,5,5,Whitefield,23,2,Semi,5,13,19079449
+3224,2,3,Whitefield,28,0,Furnished,3,12,23022828
+3012,2,2,Bannerghatta,10,1,Unfurnished,16,24,17346072
+3345,4,4,Whitefield,24,1,Unfurnished,8,10,24839321
+1763,3,3,Whitefield,3,2,Semi,3,10,12862913
+2539,1,2,Indiranagar,25,1,Furnished,6,8,22688016
+1790,3,4,Yelahanka,27,1,Semi,1,3,10893625
+3403,4,4,JP Nagar,25,0,Unfurnished,16,20,20806246
+1878,3,4,JP Nagar,5,1,Semi,7,8,13207445
+2956,3,4,JP Nagar,0,0,Semi,14,19,19176072
+1175,4,4,HSR Layout,19,1,Unfurnished,14,20,8950916
+434,2,2,Marathahalli,22,0,Semi,7,16,3333876
+2653,2,3,Yelahanka,27,1,Furnished,15,23,16823061
+2355,3,3,JP Nagar,15,1,Semi,18,20,16128515
+1985,4,5,Whitefield,14,1,Semi,10,11,15662744
+3473,2,3,Whitefield,16,2,Semi,1,3,23682715
+1421,3,4,JP Nagar,7,1,Unfurnished,16,23,8453518
+3013,3,4,Bannerghatta,27,1,Furnished,15,19,18842811
+1529,3,4,JP Nagar,25,1,Semi,14,19,9435226
+1900,3,4,Whitefield,11,0,Semi,12,19,14880727
+1102,4,4,HSR Layout,26,2,Semi,14,17,9269226
+2849,3,3,Koramangala,21,0,Semi,3,5,24872099
+3177,3,4,Koramangala,20,1,Semi,15,22,25635177
+1979,2,3,Yelahanka,9,1,Unfurnished,11,16,10587852
+561,3,4,Yelahanka,26,1,Furnished,3,4,3887179
+601,2,2,JP Nagar,14,1,Furnished,2,3,4088169
+2381,2,3,Indiranagar,29,1,Semi,16,25,17346494
+1395,3,3,JP Nagar,8,0,Furnished,17,22,9991869
+2717,1,2,Bannerghatta,1,2,Unfurnished,17,18,15910505
+1215,2,3,JP Nagar,4,1,Semi,16,23,7875589
+855,3,3,Yelahanka,5,2,Semi,11,20,5751295
+1675,2,2,Koramangala,6,2,Semi,3,4,15661080
+1416,2,3,Whitefield,20,2,Semi,11,15,11434025
+2743,3,4,JP Nagar,24,1,Semi,19,22,17089108
+3167,3,4,Whitefield,0,1,Unfurnished,14,19,24050134
+737,2,2,Whitefield,22,2,Semi,15,22,5397283
+1278,4,4,Indiranagar,25,1,Unfurnished,4,12,10158061
+1476,3,3,Whitefield,6,0,Furnished,14,16,13511024
+1191,3,3,Koramangala,19,2,Unfurnished,16,23,10224357
+2664,3,3,HSR Layout,24,2,Unfurnished,17,18,18919988
+1163,5,5,HSR Layout,29,1,Semi,4,11,9642684
+2635,3,4,Marathahalli,11,0,Semi,12,20,17800538
+779,3,4,Bannerghatta,15,1,Furnished,18,20,5751135
+892,3,3,JP Nagar,15,2,Semi,12,21,6274678
+1580,2,3,Bannerghatta,10,2,Semi,17,18,10605094
+2462,2,3,Koramangala,20,1,Furnished,13,19,23926758
+464,3,3,Whitefield,3,0,Semi,3,4,4701047
+2968,3,4,HSR Layout,12,2,Unfurnished,3,6,21156485
+1767,3,3,Bannerghatta,6,1,Semi,19,25,11407284
+1552,2,2,Koramangala,3,1,Furnished,19,22,15721915
+2427,3,4,HSR Layout,14,2,Semi,18,26,20713625
+3095,2,2,Whitefield,18,0,Unfurnished,12,17,20560561
+1895,3,3,Bannerghatta,8,1,Unfurnished,11,13,9904983
+1562,3,3,HSR Layout,10,0,Unfurnished,6,10,10685240
+1922,3,3,JP Nagar,7,1,Semi,11,20,13202848
+3040,3,3,Yelahanka,0,2,Semi,3,7,17685168
+791,3,3,JP Nagar,22,1,Unfurnished,1,9,5528019
+2098,2,2,Marathahalli,24,2,Furnished,1,6,14491917
+818,3,3,Marathahalli,23,1,Furnished,4,5,6055747
+2736,1,2,HSR Layout,7,1,Semi,9,16,20343551
+778,3,4,Yelahanka,12,1,Furnished,9,12,5228267
+2196,3,4,Koramangala,21,1,Unfurnished,8,16,16026072
+2678,3,3,JP Nagar,26,1,Semi,12,15,18005508
+3465,3,3,Koramangala,3,0,Semi,6,7,29082894
+2488,4,5,Yelahanka,7,1,Furnished,4,9,16209744
+3499,5,6,Koramangala,2,1,Furnished,9,11,31665582
+2582,2,3,Yelahanka,28,2,Unfurnished,9,13,12691500
+600,2,2,HSR Layout,8,1,Furnished,5,6,5537460
+2263,2,3,Koramangala,28,2,Unfurnished,18,27,18797023
+1179,2,3,JP Nagar,1,0,Furnished,7,13,7940616
+3377,3,3,Whitefield,1,1,Furnished,0,8,28722817
+902,4,5,Marathahalli,27,1,Unfurnished,16,20,6390643
+2854,2,2,Whitefield,12,1,Furnished,6,15,24130380
+2151,2,2,Koramangala,14,0,Unfurnished,13,15,17623647
+1204,2,2,Whitefield,27,2,Semi,16,25,8844093
+2546,3,4,JP Nagar,22,2,Semi,8,13,17402168
+3131,3,4,JP Nagar,11,1,Semi,16,22,19218522
+2295,2,2,Koramangala,25,0,Furnished,4,7,21713757
+3173,4,5,HSR Layout,3,2,Semi,19,23,25022983
+1970,3,4,Whitefield,25,1,Semi,7,13,14771728
+1360,1,2,HSR Layout,7,2,Furnished,5,12,11903748
+3060,3,4,HSR Layout,8,2,Furnished,10,11,27512468
+1885,3,3,Yelahanka,22,2,Unfurnished,18,25,9512233
+3090,2,3,Indiranagar,4,1,Furnished,3,4,27482888
+1428,1,1,Koramangala,23,0,Unfurnished,17,22,10512561
+902,1,1,Marathahalli,19,1,Furnished,0,6,6219919
+3214,2,3,JP Nagar,17,1,Unfurnished,12,14,19871155
+797,4,4,JP Nagar,10,2,Unfurnished,13,22,5730393
+1270,4,5,Koramangala,14,0,Semi,0,6,11269673
+3242,2,3,Yelahanka,27,0,Semi,10,17,18843531
+792,2,2,Bannerghatta,21,2,Semi,16,24,4589668
+606,2,2,Bannerghatta,8,2,Unfurnished,3,4,3838286
+1438,2,2,Bannerghatta,16,2,Semi,11,19,8223286
+2281,4,4,Yelahanka,26,2,Furnished,9,13,12695758
+3339,2,3,Marathahalli,25,1,Semi,5,13,20767703
+1884,2,3,JP Nagar,11,1,Unfurnished,0,6,11675207
+1263,2,3,Koramangala,6,2,Semi,6,15,11630081
+3190,3,3,Yelahanka,9,1,Unfurnished,15,19,15014432
+963,2,2,JP Nagar,24,1,Furnished,13,15,6272948
+1420,3,3,HSR Layout,25,0,Furnished,19,21,13262430
+495,2,3,Whitefield,24,1,Semi,19,24,3843662
+2323,3,3,Whitefield,9,2,Semi,5,14,19059181
+2157,3,4,Yelahanka,26,1,Furnished,4,7,12324223
+2932,2,2,JP Nagar,12,1,Semi,17,25,19877781
+2678,2,3,Indiranagar,18,1,Furnished,14,18,22178461
+3196,4,5,Marathahalli,10,1,Semi,5,11,23845229
+2078,4,4,Bannerghatta,12,1,Furnished,18,24,14440724
+940,3,3,Marathahalli,20,1,Semi,0,3,6708504
+1459,3,4,Marathahalli,7,2,Semi,0,5,9720181
+2972,4,5,Yelahanka,7,1,Furnished,12,15,19241563
+1583,3,3,HSR Layout,3,0,Semi,2,3,13154512
+2122,1,1,Marathahalli,14,0,Semi,9,16,12657890
+2219,4,5,Whitefield,27,1,Unfurnished,2,6,14144607
+3025,2,2,HSR Layout,10,1,Semi,8,15,24621783
+3129,3,4,Koramangala,10,2,Semi,7,10,25188619
+3004,2,3,Marathahalli,0,1,Unfurnished,2,7,19471288
+1997,1,1,Marathahalli,16,2,Unfurnished,12,17,12254596
+3460,2,2,Koramangala,14,1,Semi,5,7,30466256
+3093,3,3,Marathahalli,19,1,Furnished,12,14,24519087
+1195,2,2,Koramangala,5,1,Semi,19,23,11696937
+1451,2,2,HSR Layout,23,2,Unfurnished,19,23,9872209
+2043,2,3,Whitefield,21,1,Semi,11,15,16293826
+1763,3,4,Koramangala,27,1,Unfurnished,12,18,13359181
+2381,5,5,Indiranagar,24,1,Semi,1,3,20292482
+1754,3,3,Yelahanka,14,0,Unfurnished,15,21,9395134
+2063,3,3,Yelahanka,8,1,Unfurnished,5,12,9894258
+1929,4,5,Koramangala,13,1,Unfurnished,18,21,17374084
+2438,3,3,Yelahanka,17,1,Semi,12,20,12606339
+1896,2,2,Marathahalli,25,1,Unfurnished,16,18,12353460
+2637,2,3,Bannerghatta,16,1,Semi,8,16,16303581
+1808,2,3,Bannerghatta,17,2,Semi,16,21,11505933
+1800,2,2,Yelahanka,4,2,Semi,1,3,9470982
+1706,2,2,HSR Layout,19,2,Semi,18,25,13275616
+3080,3,3,JP Nagar,19,0,Furnished,18,20,22946548
+3075,2,3,HSR Layout,8,0,Unfurnished,6,12,21002716
+1372,3,3,JP Nagar,10,1,Semi,9,12,9437116
+2168,3,3,Bannerghatta,23,1,Unfurnished,9,18,11388888
+1682,2,2,Bannerghatta,21,1,Unfurnished,19,22,9181775
+1109,4,5,Koramangala,0,0,Semi,8,11,11593884
+1879,3,4,Whitefield,17,1,Semi,16,21,14397125
+1834,2,2,Indiranagar,5,0,Furnished,14,21,16334333
+1048,3,3,HSR Layout,26,2,Semi,1,9,8373441
+717,3,4,Marathahalli,1,1,Furnished,3,10,6238603
+1657,3,4,JP Nagar,14,1,Unfurnished,18,27,9532593
+1083,3,4,Yelahanka,28,0,Unfurnished,16,21,5697297
+1063,3,4,Marathahalli,25,1,Unfurnished,4,7,7039219
+2398,3,4,Whitefield,20,1,Unfurnished,6,12,17149756
+2031,2,3,JP Nagar,13,2,Semi,17,22,13343515
+1895,2,3,HSR Layout,4,2,Semi,6,10,14580575
+1536,1,2,Koramangala,5,1,Unfurnished,16,18,11802852
+2253,3,4,Marathahalli,5,2,Furnished,6,13,16212889
+1920,2,2,Whitefield,29,2,Furnished,3,8,16332588
+2889,4,4,HSR Layout,21,2,Unfurnished,7,11,21172297
+963,3,3,Bannerghatta,29,2,Unfurnished,12,20,5077969
+1691,4,5,Bannerghatta,17,1,Unfurnished,3,12,8866453
+2036,5,5,HSR Layout,13,1,Unfurnished,5,14,17107109
+3399,4,5,HSR Layout,9,0,Unfurnished,4,7,23370591
+1098,4,5,HSR Layout,13,0,Semi,11,14,10248206
+2560,2,2,JP Nagar,12,2,Unfurnished,3,8,13966099
+401,3,4,HSR Layout,29,1,Semi,8,13,4128405
+1041,2,2,Marathahalli,2,2,Furnished,3,5,8758040
+2667,2,2,Whitefield,29,2,Semi,18,19,19813020
+1989,3,3,JP Nagar,5,2,Furnished,13,21,13108760
+1254,3,4,HSR Layout,28,2,Unfurnished,4,7,8964905
+2159,2,2,Indiranagar,7,1,Semi,17,18,17291150
+2832,3,4,Yelahanka,11,0,Semi,9,10,15833726
+2061,4,4,Indiranagar,12,1,Unfurnished,18,20,15599316
+1553,3,3,Whitefield,10,0,Unfurnished,11,17,10162687
+1476,3,3,Bannerghatta,11,0,Semi,17,23,9361801
+2107,4,5,Koramangala,0,1,Semi,16,19,19043367
+3177,5,6,Koramangala,16,2,Semi,10,14,26379093
+2095,3,4,Yelahanka,15,1,Semi,2,4,10839817
+2133,4,4,Bannerghatta,10,1,Semi,16,18,14557596
+1839,5,5,JP Nagar,12,1,Unfurnished,0,7,11910658
+2694,4,5,JP Nagar,17,1,Semi,14,15,19015769
+1235,2,3,JP Nagar,10,0,Unfurnished,8,15,7656896
+602,2,3,Koramangala,27,2,Unfurnished,14,15,4644119
+522,2,3,Indiranagar,11,1,Furnished,2,8,4955166
+800,1,2,Koramangala,5,2,Semi,18,21,6978526
+1166,3,4,Marathahalli,8,0,Furnished,12,20,9990095
+693,3,3,HSR Layout,15,2,Semi,11,17,6452348
+2727,4,5,JP Nagar,3,1,Semi,19,21,17755267
+3331,2,2,Indiranagar,2,1,Unfurnished,0,8,26869184
+597,4,4,Whitefield,27,1,Unfurnished,16,21,4869950
+3429,3,4,Yelahanka,15,2,Unfurnished,12,20,19570469
+2330,3,4,Whitefield,23,1,Furnished,0,8,20564973
+3199,4,4,HSR Layout,26,1,Semi,9,15,23387631
+2591,3,4,Indiranagar,25,2,Semi,14,16,20319240
+1008,2,3,Koramangala,29,2,Semi,6,14,8591275
+1547,4,4,Koramangala,24,1,Furnished,17,23,15346665
+586,2,2,Marathahalli,11,2,Unfurnished,15,21,4278667
+2911,1,1,Marathahalli,10,1,Unfurnished,13,21,19638084
+2194,4,5,Koramangala,4,1,Semi,17,18,20453553
+1059,2,2,Whitefield,24,1,Furnished,6,8,8047441
+3211,3,4,Yelahanka,17,2,Furnished,16,25,17870782
+3402,2,2,JP Nagar,18,2,Unfurnished,17,25,20996993
+2355,4,4,Whitefield,22,1,Furnished,11,18,18030335
+2850,2,2,Yelahanka,22,1,Furnished,7,14,17692672
+1769,5,6,Marathahalli,5,1,Unfurnished,1,6,11848572
+2386,3,4,HSR Layout,21,2,Semi,6,8,18099691
+1934,2,2,Yelahanka,17,2,Semi,3,9,9709028
+546,3,3,Koramangala,25,1,Furnished,17,20,6007592
+3311,5,5,Marathahalli,5,2,Unfurnished,5,9,19979194
+2134,3,4,Marathahalli,3,2,Furnished,8,10,17213415
+2243,2,2,JP Nagar,11,1,Semi,8,10,14561219
+888,3,4,Koramangala,18,0,Furnished,13,21,9374126
+3376,3,3,JP Nagar,28,1,Semi,7,15,22032183
+2359,3,3,Koramangala,26,1,Semi,18,24,18245655
+2063,3,3,JP Nagar,28,1,Furnished,2,7,15182831
+2998,2,2,Yelahanka,1,1,Furnished,17,25,16463320
+2785,2,2,Whitefield,16,2,Furnished,4,8,21868728
+3319,3,3,HSR Layout,10,0,Unfurnished,13,17,22280681
+1040,2,3,HSR Layout,10,1,Semi,3,8,8920040
+2202,2,2,Koramangala,20,1,Unfurnished,6,7,18236358
+2920,4,5,Indiranagar,15,1,Semi,19,20,24516656
+2369,3,3,Bannerghatta,1,1,Semi,11,13,14456946
+2598,3,3,Marathahalli,1,1,Semi,1,9,18978389
+1838,4,5,Marathahalli,22,0,Semi,10,17,11859036
+2034,3,3,Koramangala,7,1,Furnished,13,22,20535181
+662,4,5,Yelahanka,12,1,Unfurnished,15,20,4110173
+2187,3,4,JP Nagar,9,0,Semi,19,21,16173729
+2591,1,1,Indiranagar,7,2,Semi,5,12,21430942
+2793,2,3,Whitefield,29,1,Unfurnished,3,11,19805656
+1023,3,4,JP Nagar,3,1,Unfurnished,14,21,7245573
+1416,3,3,JP Nagar,14,2,Furnished,0,7,10316125
+1280,2,3,Koramangala,29,0,Furnished,6,11,11603508
+2449,2,2,Koramangala,0,0,Furnished,11,13,20133706
+3344,2,2,Yelahanka,10,2,Furnished,9,15,20319213
+1727,2,2,Marathahalli,6,1,Unfurnished,4,8,11343388
+2701,3,3,Koramangala,16,1,Semi,11,13,24548723
+852,2,3,Koramangala,26,2,Semi,17,26,7598934
+1583,3,3,Koramangala,19,2,Semi,9,16,12614872
+3462,3,3,Yelahanka,23,2,Semi,5,11,18393111
+2456,3,4,Marathahalli,17,1,Semi,11,16,17557603
+2082,4,4,Whitefield,21,1,Semi,6,9,15190590
+3263,2,2,Whitefield,28,1,Semi,17,21,22683818
+2655,3,4,Bannerghatta,21,0,Unfurnished,1,4,15383205
+1554,2,3,Bannerghatta,11,1,Semi,9,17,9558736
+803,2,3,Koramangala,8,1,Semi,14,17,7487184
+2599,5,6,Bannerghatta,4,2,Semi,11,18,15745291
+2501,2,3,Marathahalli,9,1,Unfurnished,16,23,16652711
+2096,1,2,Yelahanka,3,1,Furnished,3,10,11919132
+1027,3,4,Whitefield,4,1,Unfurnished,6,13,8318761
+986,1,1,JP Nagar,27,0,Semi,8,10,5574291
+2048,4,5,Whitefield,27,0,Furnished,18,21,18278803
+1843,2,3,Whitefield,9,1,Semi,6,15,13932735
+1845,4,5,Marathahalli,10,0,Unfurnished,1,4,12176632
+503,3,3,Bannerghatta,20,1,Semi,5,7,3572675
+653,3,3,JP Nagar,23,2,Semi,17,26,5062979
+2957,4,5,Marathahalli,9,2,Furnished,5,14,20661254
+1896,2,3,Koramangala,27,1,Furnished,12,16,17833851
+498,5,6,Yelahanka,7,1,Semi,18,27,4033145
+2600,2,2,HSR Layout,1,2,Semi,1,4,21824425
+2284,3,3,Whitefield,22,2,Unfurnished,11,18,16951606
+3361,2,3,HSR Layout,7,0,Unfurnished,14,21,23214220
+2319,3,3,Yelahanka,15,2,Semi,13,21,14032297
+1277,2,3,Yelahanka,26,1,Semi,5,9,6961190
+737,4,4,Marathahalli,21,2,Semi,17,20,5606400
+3269,4,4,Marathahalli,4,2,Unfurnished,4,7,23046382
+1356,5,6,Marathahalli,26,0,Unfurnished,17,22,9882484
+2104,2,3,HSR Layout,24,2,Semi,2,3,16020294
+560,3,4,Marathahalli,28,1,Unfurnished,2,5,3932912
+2003,3,4,Yelahanka,2,2,Furnished,9,15,12185995
+3248,2,2,Koramangala,11,1,Unfurnished,18,21,27363550
+797,2,2,Marathahalli,12,2,Semi,2,7,5377788
+1700,2,2,Indiranagar,12,0,Furnished,11,20,14289108
+1215,3,4,Bannerghatta,9,1,Unfurnished,15,17,7262997
+1927,3,3,HSR Layout,3,0,Semi,16,18,15528595
+2319,3,4,Indiranagar,8,2,Unfurnished,6,12,17726749
+1815,1,1,Marathahalli,21,2,Semi,12,18,11295749
+1558,1,2,Yelahanka,23,2,Semi,1,9,7850463
+1618,1,2,Koramangala,22,2,Semi,3,5,12560214
+800,5,5,Whitefield,26,0,Semi,9,18,7718948
+1039,1,2,JP Nagar,1,1,Furnished,6,8,6932912
+3135,2,3,Bannerghatta,18,0,Unfurnished,16,17,17753141
+859,2,2,JP Nagar,0,1,Unfurnished,19,21,6099518
+1354,4,5,Marathahalli,24,1,Furnished,5,12,11364832
+869,5,6,Bannerghatta,28,1,Semi,18,26,6708821
+1445,3,4,Bannerghatta,6,1,Furnished,4,9,9308863
+3197,3,3,Koramangala,16,0,Semi,9,15,25175063
+2093,3,3,Bannerghatta,2,0,Furnished,8,9,13572169
+2485,1,2,HSR Layout,19,0,Semi,12,18,17835133
+2677,5,5,Indiranagar,19,2,Furnished,18,26,25445758
+962,3,4,Indiranagar,20,2,Furnished,5,8,9388485
+2885,3,4,Indiranagar,29,2,Semi,3,4,24876980
+2199,3,4,HSR Layout,2,1,Unfurnished,2,6,14956339
+2474,3,4,JP Nagar,2,1,Unfurnished,2,3,16565118
+625,3,4,Koramangala,16,2,Unfurnished,3,11,5497132
+1197,5,5,Bannerghatta,6,1,Unfurnished,4,9,7570209
+2731,4,5,HSR Layout,26,1,Semi,7,8,21268796
+3326,3,3,Indiranagar,25,1,Semi,15,23,28002776
+1359,3,3,Marathahalli,13,0,Semi,2,11,9515654
+1904,1,2,Whitefield,16,1,Semi,11,13,15170738
+852,3,4,Bannerghatta,17,1,Semi,7,16,6065150
+3467,1,1,HSR Layout,12,1,Unfurnished,12,20,25972384
+1215,3,3,Yelahanka,19,0,Unfurnished,3,10,5979891
+1058,5,5,HSR Layout,28,1,Unfurnished,13,16,9341841
+946,3,4,Koramangala,19,2,Semi,13,15,9345477
+1615,3,3,Koramangala,20,0,Unfurnished,12,19,11860836
+416,2,3,HSR Layout,26,1,Unfurnished,5,10,3038589
+1643,2,3,Indiranagar,17,2,Semi,16,22,12508563
+2605,3,4,Whitefield,3,0,Furnished,3,7,19131334
+2924,2,2,Bannerghatta,0,0,Unfurnished,7,9,16030827
+1469,2,3,Koramangala,17,1,Semi,16,25,13844864
+2965,2,3,Bannerghatta,0,1,Semi,2,5,17245842
+2546,3,4,Indiranagar,25,1,Furnished,16,23,22436476
+2168,3,4,Bannerghatta,25,2,Furnished,8,16,15243822
+1460,1,2,Marathahalli,12,0,Unfurnished,1,3,8599271
+2727,3,3,Koramangala,19,1,Unfurnished,12,18,22748554
+2944,3,4,Indiranagar,19,1,Furnished,19,27,25975826
+701,3,4,Indiranagar,22,0,Semi,1,8,6342444
+580,3,3,Whitefield,9,1,Semi,19,22,5190874
+1006,2,3,Whitefield,26,1,Semi,10,11,7783874
+1099,3,3,Marathahalli,10,1,Semi,14,20,7524013
+1392,3,4,Indiranagar,8,0,Furnished,10,18,13585357
+1539,4,4,JP Nagar,8,1,Furnished,2,8,11112935
+590,3,3,Indiranagar,4,1,Furnished,2,7,6653976
+2700,2,3,Whitefield,25,2,Unfurnished,11,19,17903954
+1380,2,3,JP Nagar,0,0,Furnished,4,6,9353303
+3375,3,4,Koramangala,16,1,Unfurnished,19,20,27331765
+2406,4,4,Koramangala,21,1,Unfurnished,6,7,17818501
+1584,3,3,Bannerghatta,1,2,Furnished,6,10,11228264
+527,3,3,HSR Layout,23,1,Unfurnished,12,18,4871404
+2465,3,4,Whitefield,12,1,Unfurnished,8,17,18280979
+2216,3,3,HSR Layout,8,2,Unfurnished,12,13,14842678
+2158,2,2,JP Nagar,28,2,Furnished,11,12,15180056
+3013,4,5,Whitefield,3,1,Semi,12,17,24100329
+969,2,2,Marathahalli,4,1,Semi,9,14,7553380
+1746,3,3,Indiranagar,10,2,Unfurnished,0,5,12311138
+2295,5,6,Marathahalli,23,2,Furnished,7,13,17700787
+3133,1,1,JP Nagar,18,2,Furnished,15,23,21455359
+1025,2,3,Whitefield,20,1,Semi,12,15,7439932
+3301,2,3,Yelahanka,2,0,Semi,2,11,17611110
+2086,4,5,JP Nagar,11,1,Unfurnished,2,3,13049002
+3409,1,2,Yelahanka,25,2,Furnished,4,8,21018155
+554,1,2,Indiranagar,18,1,Semi,10,19,5011286
+2937,1,1,Koramangala,18,1,Furnished,6,14,26138854
+1809,1,1,Koramangala,12,2,Semi,9,18,14615514
+1184,1,2,JP Nagar,27,1,Furnished,9,10,7651447
+645,3,4,HSR Layout,6,2,Furnished,19,28,7420481
+1900,3,3,Whitefield,14,1,Semi,1,4,15832154
+2105,2,3,Whitefield,22,1,Furnished,2,11,18059574
+3206,2,3,Koramangala,6,1,Semi,7,8,28210434
+937,1,2,Bannerghatta,25,2,Unfurnished,10,11,4894860
+2290,2,2,Marathahalli,7,0,Semi,12,21,16637915
+2241,3,3,Bannerghatta,4,0,Furnished,6,12,14243727
+1320,3,4,Indiranagar,20,2,Semi,12,16,10978398
+2855,1,2,Marathahalli,13,0,Unfurnished,1,8,18320576
+924,3,3,Marathahalli,3,1,Semi,5,10,6503727
+3275,2,2,JP Nagar,22,1,Semi,8,15,18953328
+1929,4,5,Koramangala,9,1,Semi,19,27,17190518
+3350,3,4,Bannerghatta,19,1,Semi,1,9,19403837
+435,3,3,Bannerghatta,14,1,Furnished,17,18,3855980
+1084,2,2,Koramangala,17,1,Unfurnished,15,23,8077679
+419,4,4,Bannerghatta,19,1,Semi,11,17,3130228
+2768,1,2,Yelahanka,12,1,Unfurnished,6,10,12978104
+2959,2,2,Koramangala,28,0,Unfurnished,6,14,20148787
+799,2,3,JP Nagar,7,1,Furnished,16,19,5723726
+3101,2,2,HSR Layout,8,0,Furnished,12,16,26359169
+1371,5,5,Marathahalli,15,1,Semi,10,16,10388100
+2306,3,3,JP Nagar,18,1,Furnished,5,12,17121399
+2918,2,2,Whitefield,15,0,Furnished,13,17,25252204
+1566,3,4,Indiranagar,6,2,Furnished,5,9,14926370
+1515,5,6,HSR Layout,13,1,Unfurnished,5,12,11054763
+1233,4,4,Whitefield,27,2,Furnished,1,7,9750850
+2223,3,4,Marathahalli,13,2,Semi,19,27,16929609
+3174,4,4,Bannerghatta,24,1,Semi,14,15,18989437
+2382,5,5,Koramangala,26,0,Unfurnished,16,23,20517502
+1253,3,3,Marathahalli,3,1,Semi,7,14,9935575
+450,1,1,JP Nagar,25,2,Unfurnished,4,11,2872325
+974,2,3,Indiranagar,14,1,Unfurnished,16,23,8497482
+1548,4,4,JP Nagar,2,0,Semi,19,27,11228179
+2597,2,2,HSR Layout,4,1,Furnished,0,9,20824689
+2761,4,5,HSR Layout,0,2,Furnished,17,26,26381326
+3017,2,2,Indiranagar,2,2,Semi,14,16,24609492
+2752,1,1,Yelahanka,14,0,Furnished,4,11,14529681
+2115,2,2,Whitefield,23,1,Furnished,6,13,17120138
+1081,1,2,Whitefield,26,1,Furnished,17,21,8690392
+1237,5,5,HSR Layout,7,1,Unfurnished,5,14,11059351
+1477,4,5,HSR Layout,28,2,Semi,4,12,12582769
+3450,4,4,Bannerghatta,3,1,Furnished,18,19,21673867
+2891,3,3,Koramangala,1,1,Semi,9,11,26882787
+3060,2,3,Bannerghatta,28,0,Semi,14,16,18700868
+3440,3,3,Bannerghatta,23,2,Semi,9,17,20639393
+2711,3,3,Yelahanka,23,2,Semi,15,16,14586928
+1995,3,4,Whitefield,9,1,Semi,11,15,15054443
+3451,2,3,Yelahanka,3,2,Unfurnished,17,22,18468114
+404,3,4,Yelahanka,2,0,Semi,0,9,2765924
+1526,3,4,Indiranagar,1,1,Furnished,15,22,13625972
+1619,5,6,Whitefield,24,1,Furnished,5,13,14696218
+1173,4,4,Koramangala,16,0,Unfurnished,2,11,9884863
+1276,3,4,JP Nagar,22,1,Furnished,1,8,9157302
+1391,3,3,HSR Layout,20,2,Semi,1,6,10424544
+3331,3,3,HSR Layout,23,0,Semi,12,17,25265623
+446,1,1,Koramangala,19,1,Furnished,8,14,4255712
+3314,4,5,Yelahanka,22,1,Furnished,15,20,19195225
+3270,4,5,Bannerghatta,12,1,Furnished,4,13,18961140
+3383,3,3,Indiranagar,4,2,Semi,6,9,28368151
+3103,2,3,Yelahanka,29,1,Furnished,12,15,19930130
+668,2,3,HSR Layout,20,1,Unfurnished,19,26,5431110
+769,3,4,Marathahalli,29,2,Furnished,12,19,5817795
+1035,1,2,Bannerghatta,8,0,Furnished,6,12,6366968
+1529,4,4,HSR Layout,24,1,Semi,9,12,13491916
+2093,1,1,Marathahalli,28,1,Unfurnished,14,21,12037428
+2082,2,3,Yelahanka,24,1,Furnished,5,10,12617606
+1056,4,4,Koramangala,27,2,Unfurnished,4,11,8819954
+519,3,4,Koramangala,21,2,Unfurnished,1,3,4537255
+1230,2,3,Bannerghatta,5,1,Furnished,14,20,8806483
+2210,2,2,HSR Layout,4,2,Semi,15,23,18267859
+1481,1,1,Whitefield,24,0,Furnished,18,19,11848675
+2374,3,3,Marathahalli,9,0,Semi,8,12,15577144
+1769,1,2,Indiranagar,7,1,Unfurnished,18,19,12210850
+1140,3,3,HSR Layout,6,1,Furnished,6,7,10495974
+516,5,6,Indiranagar,6,1,Semi,3,11,6113365
+2253,2,2,HSR Layout,5,1,Unfurnished,2,9,15174544
+3238,4,4,Whitefield,20,2,Furnished,19,20,23997977
+1550,5,6,Whitefield,28,1,Semi,10,12,11558556
+2331,1,2,Bannerghatta,19,1,Semi,0,4,14591088
+1412,4,5,Bannerghatta,2,0,Semi,5,6,9742544
+2064,3,4,Whitefield,18,0,Furnished,10,13,18267742
+1481,4,5,JP Nagar,21,1,Furnished,0,8,10385507
+1033,3,4,Whitefield,14,1,Furnished,6,14,9883725
+912,3,4,Koramangala,3,2,Unfurnished,5,13,7572494
+3249,3,4,Koramangala,27,0,Furnished,13,19,29046370
+1519,4,4,JP Nagar,11,0,Semi,1,7,11265178
+1541,3,4,Yelahanka,5,1,Semi,3,8,8862808
+959,3,4,Marathahalli,18,1,Semi,10,19,7108010
+887,4,4,Yelahanka,3,0,Furnished,14,18,5888545
+1296,2,3,Indiranagar,14,2,Furnished,17,24,10914370
+1612,2,2,Yelahanka,8,0,Unfurnished,0,1,8575686
+1103,2,2,HSR Layout,4,1,Semi,2,11,9273803
+1870,2,3,Yelahanka,12,1,Furnished,2,9,11917124
+980,2,2,HSR Layout,22,0,Unfurnished,6,15,7180488
+3237,4,5,JP Nagar,25,1,Furnished,0,7,23413629
+3308,2,2,Koramangala,17,2,Semi,10,12,24610532
+2694,3,3,Bannerghatta,29,1,Semi,5,11,14658211
+553,2,2,HSR Layout,29,2,Unfurnished,19,23,4739651
+2079,4,5,Koramangala,4,0,Unfurnished,2,5,15560734
+1396,5,6,Marathahalli,24,2,Furnished,18,20,11997727
+3144,3,3,Indiranagar,15,1,Unfurnished,1,7,21843945
+1643,4,4,Marathahalli,26,1,Furnished,17,25,13295093
+1492,1,2,JP Nagar,18,1,Semi,11,17,9984156
+1408,4,5,Yelahanka,13,2,Unfurnished,9,18,7617420
+2541,2,2,Yelahanka,24,1,Unfurnished,4,9,12247419
+2173,4,4,Whitefield,29,0,Semi,8,10,16990726
+1357,1,2,Whitefield,15,0,Furnished,1,9,10358211
+3459,3,4,Whitefield,26,2,Semi,1,10,23928291
+852,3,4,Marathahalli,14,1,Semi,5,9,6831786
+1627,2,3,HSR Layout,21,2,Semi,9,15,11892021
+3359,2,3,Indiranagar,3,1,Semi,17,25,29008798
+2665,1,1,Whitefield,6,1,Semi,11,20,19506783
+2921,2,3,JP Nagar,15,0,Furnished,3,8,18523933
+2879,3,3,JP Nagar,23,2,Semi,16,22,19542689
+2788,2,3,Whitefield,21,1,Semi,14,18,20619026
+950,2,2,Yelahanka,20,2,Unfurnished,5,10,4866669
+2035,1,2,Whitefield,21,1,Furnished,15,22,15674349
+1712,4,5,Indiranagar,20,1,Unfurnished,16,25,13131898
+2157,2,2,Whitefield,7,1,Unfurnished,2,8,14161618
+756,2,2,Indiranagar,16,1,Semi,9,15,6047461
+2470,1,2,JP Nagar,15,2,Semi,4,12,15285855
+2185,2,3,Whitefield,26,2,Semi,13,17,15390119
+2969,4,5,Marathahalli,22,2,Semi,12,15,21453578
+2181,2,3,Bannerghatta,9,2,Furnished,5,12,14453530
+3249,2,3,Marathahalli,9,1,Unfurnished,11,16,20395453
+3209,3,3,JP Nagar,26,1,Furnished,7,9,23424943
+2889,3,3,Indiranagar,1,2,Semi,4,6,25279191
+2031,2,3,Marathahalli,29,0,Semi,14,20,13898661
+3216,3,3,Indiranagar,8,2,Semi,15,23,26818953
+1415,4,4,Marathahalli,16,2,Unfurnished,0,1,9220208
+1748,2,2,Marathahalli,10,1,Furnished,15,21,14076102
+915,3,4,Indiranagar,9,2,Semi,4,6,7568390
+3487,3,3,HSR Layout,21,1,Semi,2,4,25885937
+3239,3,4,Marathahalli,24,1,Semi,19,26,23095006
+735,1,1,Whitefield,16,0,Furnished,14,15,5384096
+2182,1,2,Bannerghatta,3,1,Semi,12,18,11998876
+2705,4,4,JP Nagar,15,1,Furnished,15,22,19801906
+896,5,6,HSR Layout,19,1,Semi,10,18,8570161
+1295,3,4,Indiranagar,14,2,Unfurnished,1,8,10818648
+2607,2,2,HSR Layout,24,2,Unfurnished,5,11,19508577
+1251,3,4,Koramangala,26,0,Semi,5,14,10069390
+2087,3,4,Koramangala,20,1,Unfurnished,13,16,14979314
+2331,2,3,Marathahalli,4,2,Unfurnished,10,16,15527969
+3137,1,2,Marathahalli,5,0,Furnished,7,11,21575962
+2827,4,5,Whitefield,16,0,Furnished,7,9,23658745
+1968,2,3,Bannerghatta,0,0,Furnished,0,1,11750371
+1356,4,5,JP Nagar,24,1,Unfurnished,6,7,8773734
+3138,2,3,HSR Layout,18,0,Unfurnished,5,8,22118306
+2036,1,1,Koramangala,3,2,Unfurnished,7,11,15930582
+1691,2,2,Marathahalli,16,1,Furnished,18,20,12602345
+1840,3,4,Yelahanka,8,1,Furnished,19,20,11640998
+1591,4,5,Yelahanka,23,1,Semi,7,11,9136946
+1466,2,2,JP Nagar,1,1,Unfurnished,13,20,8436021
+684,4,4,HSR Layout,7,1,Semi,17,23,6192134
+2844,3,3,Marathahalli,14,2,Semi,15,21,19368174
+411,4,5,Marathahalli,6,2,Semi,8,17,4096341
+2030,2,2,Koramangala,26,1,Semi,14,16,16857674
+2946,4,5,Koramangala,5,2,Furnished,9,13,26362405
+1153,3,4,Marathahalli,0,2,Unfurnished,15,20,8573177
+2482,2,2,Indiranagar,14,2,Unfurnished,3,4,19707491
+3174,2,3,Marathahalli,22,0,Furnished,19,27,21991397
+3296,4,5,JP Nagar,25,0,Unfurnished,12,20,18796949
+489,5,6,Marathahalli,6,1,Unfurnished,4,10,4234376
+1175,1,2,Whitefield,28,1,Unfurnished,6,11,7996705
+3052,3,3,Bannerghatta,29,1,Unfurnished,8,16,16270180
+3417,4,4,Whitefield,24,1,Semi,7,10,23905932
+2025,4,5,Whitefield,16,2,Furnished,15,18,17714134
+3469,5,6,Indiranagar,1,2,Semi,5,7,27012408
+817,3,3,Indiranagar,26,2,Semi,15,20,7370862
+514,2,3,Yelahanka,8,1,Semi,5,8,3368676
+1016,2,2,Marathahalli,28,1,Semi,13,16,7347499
+1225,2,3,Whitefield,8,1,Furnished,0,6,9266951
+2049,3,4,Indiranagar,12,0,Furnished,8,16,19645225
+1916,3,3,Koramangala,5,0,Unfurnished,12,14,16047119
+812,2,2,Marathahalli,5,1,Furnished,18,22,6235620
+1128,4,4,JP Nagar,19,1,Semi,16,23,7699861
+3468,3,3,Bannerghatta,19,2,Furnished,10,11,21552891
+3208,3,4,HSR Layout,20,0,Semi,7,8,26322905
+1075,3,3,Marathahalli,2,2,Furnished,4,11,9357161
+2292,3,4,HSR Layout,16,1,Furnished,9,16,19547346
+2904,2,2,Whitefield,16,1,Unfurnished,6,7,21102724
+3367,2,2,Bannerghatta,11,1,Semi,9,10,17615285
+2639,1,2,HSR Layout,15,1,Furnished,3,7,19372247
+3186,2,2,Whitefield,14,1,Furnished,8,13,27124240
+1522,3,3,Koramangala,12,1,Unfurnished,13,18,13119592
+1971,3,3,HSR Layout,22,0,Furnished,1,5,16310323
+1377,1,1,Bannerghatta,0,0,Semi,8,16,8552636
+1408,3,4,Yelahanka,16,1,Unfurnished,0,7,8321595
+2543,2,3,Marathahalli,2,2,Semi,9,18,18522286
+2087,4,4,Whitefield,25,1,Unfurnished,9,16,15852097
+3110,5,5,Marathahalli,14,2,Furnished,19,20,24950488
+436,2,2,Bannerghatta,3,1,Semi,2,9,2857466
+1948,3,4,Indiranagar,3,2,Furnished,5,6,18883425
+2726,1,2,Whitefield,17,2,Unfurnished,5,12,17181844
+2664,3,4,HSR Layout,16,1,Semi,1,9,22410829
+3314,3,4,Whitefield,18,1,Unfurnished,17,26,22726880
+1272,2,2,Marathahalli,10,2,Unfurnished,1,4,8560234
+2221,3,3,Koramangala,19,1,Unfurnished,11,15,17446542
+1696,2,2,Whitefield,2,1,Unfurnished,4,8,10968245
+2509,2,3,HSR Layout,7,0,Semi,19,28,18787368
+995,3,3,Indiranagar,13,2,Unfurnished,6,13,8950272
+2303,2,3,Yelahanka,25,2,Semi,15,18,13992991
+1128,3,4,JP Nagar,0,0,Semi,19,24,7996296
+1765,2,2,Koramangala,13,1,Furnished,0,7,17425278
+796,5,5,Yelahanka,1,1,Furnished,0,8,6488186
+1098,2,2,Indiranagar,28,0,Semi,16,17,9097462
+3490,3,4,Whitefield,22,2,Semi,0,2,23400673
+2624,3,4,Marathahalli,3,1,Unfurnished,19,26,18474784
+2035,2,2,Bannerghatta,23,0,Furnished,12,14,12849213
+795,5,5,Marathahalli,26,1,Unfurnished,8,15,6510619
+2892,3,4,Yelahanka,28,2,Unfurnished,14,23,15983443
+475,3,3,HSR Layout,18,0,Unfurnished,2,4,4269738
+664,3,4,Marathahalli,5,1,Semi,13,20,5776497
+2902,5,6,Koramangala,24,1,Unfurnished,10,14,22291436
+2219,4,4,Marathahalli,0,0,Furnished,11,13,16580699
+1117,3,3,HSR Layout,16,0,Unfurnished,12,19,8250732
+3182,3,3,JP Nagar,7,1,Semi,12,17,18868845
+1250,2,2,Whitefield,18,1,Unfurnished,0,1,8800976
+1790,2,3,Bannerghatta,20,2,Unfurnished,9,14,10248200
+543,3,4,Yelahanka,0,2,Furnished,2,5,4501172
+1284,1,2,Whitefield,4,2,Unfurnished,3,10,8343388
+795,3,3,Marathahalli,26,1,Furnished,15,21,6465341
+3496,2,3,Indiranagar,15,2,Semi,7,15,25080260
+3395,2,2,Whitefield,5,1,Unfurnished,15,20,21347886
+3338,3,3,JP Nagar,7,1,Furnished,16,18,21415973
+1892,4,4,Marathahalli,12,0,Unfurnished,18,27,13250349
+1567,1,1,Bannerghatta,15,0,Furnished,14,22,8898687
+3016,3,3,HSR Layout,29,1,Unfurnished,15,21,22421619
+1462,4,4,JP Nagar,2,1,Furnished,14,21,10784476
+2556,1,2,Marathahalli,18,1,Unfurnished,1,10,16809440
+1465,4,4,JP Nagar,11,1,Semi,10,17,11041017
+1609,2,3,Whitefield,15,1,Furnished,0,3,14153009
+3382,2,3,Bannerghatta,26,1,Furnished,14,20,22593691
+2845,5,5,HSR Layout,10,1,Furnished,18,25,26987211
+1033,2,2,Marathahalli,9,2,Furnished,3,5,8528732
+1556,3,3,Koramangala,24,2,Furnished,10,13,15026227
+1638,4,5,Yelahanka,19,1,Unfurnished,4,8,8418235
+1132,1,1,HSR Layout,3,1,Unfurnished,2,8,7791005
+634,3,4,Koramangala,11,1,Unfurnished,12,13,5613988
+3105,5,5,JP Nagar,22,2,Semi,9,18,21225532
+1150,2,2,Indiranagar,1,1,Semi,10,15,9863215
+3035,4,5,HSR Layout,23,1,Semi,17,24,25747090
+3480,3,4,JP Nagar,21,0,Unfurnished,1,10,22620686
+1353,3,3,Koramangala,18,1,Semi,6,15,11615833
+2939,3,4,Whitefield,24,1,Unfurnished,8,9,20251088
+3360,2,3,Whitefield,4,2,Semi,9,10,27300678
+1942,4,5,Indiranagar,7,1,Semi,17,20,16088650
+1597,4,5,Yelahanka,6,1,Furnished,6,12,11054379
+2076,3,4,HSR Layout,13,2,Furnished,6,8,16859041
+1591,3,3,HSR Layout,23,2,Semi,2,3,13102280
+2617,3,3,HSR Layout,22,1,Unfurnished,11,12,17901522
+1816,3,4,Yelahanka,2,1,Semi,6,11,11500016
+3393,3,3,JP Nagar,17,1,Unfurnished,16,20,20680515
+3242,3,3,Bannerghatta,15,2,Semi,0,1,17832972
+3081,3,4,Bannerghatta,22,0,Semi,4,8,17038402
+1617,3,3,Indiranagar,18,2,Unfurnished,15,18,12612016
+1940,3,4,HSR Layout,18,1,Unfurnished,14,16,15715759
+2476,1,2,JP Nagar,17,1,Furnished,1,10,17693028
+1845,2,2,Whitefield,19,0,Furnished,8,9,14585298
+2786,2,3,Koramangala,15,1,Semi,6,13,22356439
+1919,3,4,JP Nagar,7,1,Unfurnished,3,7,12140435
+1788,3,4,Yelahanka,27,0,Unfurnished,19,24,9956245
+2256,3,4,Bannerghatta,0,1,Semi,17,22,14689583
+1765,3,4,Bannerghatta,16,2,Furnished,3,4,11183718
+899,3,3,Whitefield,11,1,Unfurnished,12,18,7254696
+2080,2,2,Whitefield,29,2,Furnished,0,9,16750104
+910,3,4,Yelahanka,20,0,Unfurnished,2,4,5547003
+616,3,4,Koramangala,10,1,Furnished,15,22,7413034
+1724,4,4,Whitefield,4,0,Semi,3,9,14494287
+1555,2,3,Indiranagar,26,1,Furnished,15,20,14182320
+2227,1,1,Koramangala,11,2,Semi,18,22,17601149
+2210,2,3,Whitefield,16,1,Semi,0,4,17466423
+2892,1,2,Marathahalli,5,0,Unfurnished,4,10,17595235
+3323,3,4,JP Nagar,0,1,Unfurnished,18,22,19468665
+1605,2,3,Whitefield,4,1,Furnished,10,15,12995814
+2614,3,4,Indiranagar,24,1,Furnished,12,18,24311969
+490,3,4,HSR Layout,27,2,Furnished,19,24,4718362
+1113,1,2,Whitefield,13,2,Semi,4,11,8255715
+2281,2,2,Bannerghatta,4,1,Furnished,3,12,14442192
+438,2,2,Bannerghatta,21,1,Unfurnished,3,10,2356597
+572,2,2,Bannerghatta,23,1,Semi,3,10,3315634
+1052,2,3,HSR Layout,26,0,Semi,3,7,8724245
+1153,4,5,Bannerghatta,0,1,Semi,19,20,8511976
+1643,2,3,Marathahalli,29,1,Semi,17,25,10773600
+1481,5,6,Whitefield,17,1,Unfurnished,17,21,12371508
+2083,2,3,Yelahanka,15,1,Semi,15,16,12371290
+2923,4,5,Bannerghatta,8,0,Furnished,8,13,18682759
+855,3,4,Koramangala,18,1,Semi,17,25,8528350
+1228,3,3,Yelahanka,21,0,Unfurnished,1,5,7165380
+1294,3,4,HSR Layout,4,0,Unfurnished,3,11,9926617
+1784,3,3,Marathahalli,26,2,Unfurnished,11,19,10916578
+2358,3,3,Koramangala,1,0,Unfurnished,6,9,20355549
+3472,3,4,Koramangala,29,1,Semi,14,23,29424227
+2834,3,4,Koramangala,14,0,Semi,6,9,21965738
+2396,1,1,Koramangala,6,2,Semi,16,17,20158460
+2795,2,2,Yelahanka,3,1,Semi,15,17,15638866
+589,3,4,Yelahanka,0,1,Furnished,18,24,4908545
+904,3,4,Whitefield,12,1,Unfurnished,8,10,7053437
+1614,3,3,Bannerghatta,19,2,Semi,13,19,9427925
+1931,3,4,JP Nagar,21,2,Furnished,16,17,14480767
+1223,5,6,Whitefield,6,1,Unfurnished,4,5,9931654
+1328,2,3,Whitefield,14,2,Unfurnished,1,6,8910240
+1333,2,2,Marathahalli,22,2,Furnished,19,28,10166042
+1540,2,2,Marathahalli,13,2,Semi,15,23,11487045
+533,3,3,Bannerghatta,22,1,Semi,13,16,3365325
+2505,4,5,JP Nagar,18,1,Unfurnished,13,16,16040964
+1084,2,3,Marathahalli,21,1,Semi,0,1,7301880
+3119,3,3,Bannerghatta,28,2,Semi,2,5,17401765
+2620,2,2,Bannerghatta,23,1,Unfurnished,6,7,13697533
+2252,3,3,Yelahanka,19,1,Semi,14,22,12360068
+1214,3,4,Indiranagar,28,1,Unfurnished,18,19,10268932
+1572,2,2,Yelahanka,23,2,Semi,19,24,8494147
+479,3,3,JP Nagar,17,2,Unfurnished,1,10,3658994
+3333,2,3,Marathahalli,9,0,Unfurnished,18,25,19219846
+602,1,2,JP Nagar,8,2,Unfurnished,8,12,4271223
+3211,2,3,Whitefield,24,1,Unfurnished,18,27,22338013
+1652,1,1,Whitefield,7,2,Furnished,4,13,13627223
+2099,2,3,JP Nagar,25,1,Unfurnished,17,19,12120782
+1650,3,4,Indiranagar,29,1,Semi,15,21,13462131
+2082,3,3,Indiranagar,28,2,Unfurnished,3,7,14739416
+1955,3,4,Yelahanka,9,1,Semi,11,19,12353554
+2494,1,1,JP Nagar,16,2,Furnished,6,13,16910577
+1656,3,3,Marathahalli,1,1,Unfurnished,13,20,11414528
+1949,2,3,Yelahanka,5,1,Furnished,11,20,12507877
+1566,2,3,HSR Layout,25,1,Unfurnished,2,7,10896664
+1796,4,5,Indiranagar,4,1,Furnished,4,10,17488242
+3103,1,2,Koramangala,27,1,Semi,16,17,26007837
+870,3,4,Yelahanka,29,0,Furnished,9,15,5826007
+3418,3,4,Whitefield,8,1,Semi,9,11,25526640
+1435,2,2,Yelahanka,4,0,Semi,10,16,8061446
+1753,2,2,JP Nagar,17,2,Unfurnished,16,25,10121145
+3183,2,3,Koramangala,25,2,Unfurnished,4,12,25750452
+3231,4,4,JP Nagar,19,1,Furnished,12,21,23364120
+1367,2,3,Bannerghatta,8,2,Semi,9,17,8348480
+757,2,2,Whitefield,16,1,Semi,8,11,6510034
+3419,2,2,Whitefield,26,1,Furnished,16,24,24289847
+1067,3,3,Indiranagar,16,2,Semi,0,6,9868043
+772,2,3,Yelahanka,11,2,Furnished,3,9,5568439
+1431,2,2,Indiranagar,6,1,Furnished,3,9,13680801
+1545,3,4,Koramangala,26,2,Semi,17,20,14397395
+1771,4,4,Yelahanka,2,1,Furnished,8,9,11155104
+3123,2,2,Bannerghatta,9,2,Unfurnished,17,21,16065579
+489,2,2,JP Nagar,1,0,Unfurnished,13,19,3698657
+3145,2,2,Bannerghatta,24,1,Semi,14,16,17438086
+939,3,3,Whitefield,2,1,Unfurnished,5,12,6817104
+3179,2,3,Koramangala,15,1,Furnished,9,16,29868720
+1268,3,4,HSR Layout,1,0,Furnished,14,18,11191618
+440,3,3,Koramangala,27,2,Semi,3,7,4712870
+1139,3,3,Marathahalli,23,0,Semi,17,18,8793080
+2346,2,2,Koramangala,9,1,Furnished,17,19,22691287
+2949,4,4,Bannerghatta,5,1,Semi,16,25,18902622
+3406,3,4,Marathahalli,21,1,Semi,11,19,24928142
+1624,3,3,Marathahalli,25,1,Semi,6,14,11984956
+1328,1,2,Yelahanka,10,1,Furnished,15,24,8218529
+2436,5,5,Yelahanka,22,0,Semi,10,17,13581862
+2908,2,3,Marathahalli,6,0,Furnished,13,22,22927933
+3179,2,2,HSR Layout,26,1,Furnished,2,4,27451263
+3199,1,1,Yelahanka,28,2,Semi,18,24,17144433
+1324,3,4,Koramangala,14,2,Semi,17,20,10935544
+3356,2,2,Bannerghatta,5,0,Furnished,9,15,21555539
+1981,2,2,Koramangala,19,1,Semi,5,8,14955435
+789,1,1,HSR Layout,26,0,Furnished,12,20,6844465
+2017,2,3,Whitefield,8,0,Furnished,9,13,17795384
+3330,3,3,Indiranagar,21,1,Semi,17,23,25098376
+655,3,3,Bannerghatta,19,1,Furnished,19,28,5017003
+1108,2,3,Yelahanka,11,0,Furnished,15,17,6442619
+2238,3,4,Bannerghatta,18,1,Furnished,5,7,15051614
+2344,3,4,Koramangala,19,0,Semi,12,19,19289612
+2897,1,1,Indiranagar,2,2,Unfurnished,3,5,21975475
+409,2,2,JP Nagar,14,2,Semi,13,15,3127073
+3271,5,5,JP Nagar,1,0,Semi,0,4,20414311
+1197,3,4,Yelahanka,29,1,Semi,19,28,6970465
+1276,2,2,HSR Layout,20,2,Furnished,4,12,9922875
+1428,3,3,JP Nagar,1,2,Semi,7,9,10189067
+1415,2,3,Bannerghatta,21,1,Semi,11,19,7703683
+2224,3,4,JP Nagar,2,0,Unfurnished,1,5,13863940
+773,2,3,Whitefield,5,0,Furnished,11,13,7387607
+2593,2,3,Whitefield,14,1,Semi,4,11,20451339
+623,2,3,Yelahanka,26,1,Unfurnished,4,10,3649364
+1662,4,4,Whitefield,9,0,Unfurnished,12,17,13333034
+2624,3,4,JP Nagar,8,1,Furnished,8,9,17230986
+2202,2,2,HSR Layout,0,0,Semi,9,11,15948209
+1252,2,2,Marathahalli,15,2,Unfurnished,0,8,8144916
+462,3,4,Marathahalli,5,1,Furnished,2,3,4757328
+1640,2,3,Yelahanka,8,0,Furnished,17,20,11098958
+3274,2,3,Indiranagar,26,1,Furnished,11,13,25252517
+3242,5,5,Marathahalli,3,1,Semi,2,7,22216261
+1088,2,3,Marathahalli,26,2,Semi,8,12,7182292
+1884,3,4,Whitefield,27,1,Furnished,1,8,16003684
+2033,5,6,Whitefield,1,1,Semi,2,7,16942679
+2552,2,3,JP Nagar,28,2,Furnished,13,21,16302612
+910,1,2,Yelahanka,3,1,Unfurnished,3,7,4843983
+784,2,2,Indiranagar,0,2,Semi,18,24,7501681
+804,4,4,Yelahanka,18,1,Unfurnished,12,16,5171102
+3270,4,4,Koramangala,25,1,Unfurnished,6,8,22992604
+917,3,4,Bannerghatta,24,0,Unfurnished,11,12,5851705
+875,2,3,Indiranagar,9,1,Unfurnished,2,3,7100795
+2400,3,4,Indiranagar,20,2,Furnished,8,16,22429005
+3156,4,4,HSR Layout,14,2,Unfurnished,1,5,24387321
+2068,3,4,Yelahanka,26,1,Semi,8,13,10971486
+2293,4,5,JP Nagar,21,1,Furnished,11,19,15336767
+3218,4,5,HSR Layout,18,2,Semi,11,18,26558234
+1860,3,3,Indiranagar,15,2,Unfurnished,14,22,13420288
+3494,3,4,Indiranagar,20,0,Furnished,1,9,32023951
+3444,2,2,Indiranagar,26,1,Semi,17,23,28369980
+3124,2,3,Marathahalli,23,1,Furnished,12,14,24056987
+1113,3,3,Yelahanka,21,2,Furnished,13,19,6890485
+482,2,2,Bannerghatta,3,0,Furnished,4,5,3403419
+1568,4,4,Bannerghatta,1,1,Semi,9,10,10472337
+2904,5,6,HSR Layout,29,2,Semi,11,14,21077069
+2301,3,4,Indiranagar,24,0,Semi,9,12,19527155
+2448,1,1,Bannerghatta,12,1,Unfurnished,10,15,13903236
+450,2,2,Whitefield,27,1,Furnished,1,2,3680946
+1084,2,3,Yelahanka,0,1,Unfurnished,4,10,6341862
+1116,3,4,Bannerghatta,16,1,Semi,6,13,6645546
+1869,3,3,JP Nagar,12,1,Furnished,5,8,12968129
+848,4,5,Yelahanka,3,0,Semi,2,6,6213892
+1280,2,3,JP Nagar,6,1,Semi,12,15,9655762
+887,4,5,Bannerghatta,16,2,Semi,2,3,6128832
+2223,4,5,Whitefield,8,2,Furnished,5,13,20358348
+2481,2,2,JP Nagar,3,0,Semi,10,12,16244924
+2542,4,5,Marathahalli,18,0,Furnished,16,17,18429019
+1974,2,3,Bannerghatta,0,1,Unfurnished,9,17,10539757
+2601,2,2,Marathahalli,9,1,Furnished,11,18,20632423
+649,3,3,Bannerghatta,3,1,Furnished,16,23,4710852
+1073,2,3,Koramangala,8,1,Unfurnished,3,7,8916812
+837,3,4,Koramangala,12,0,Semi,1,10,7892082
+2565,3,4,Koramangala,13,0,Unfurnished,10,16,21124975
+1170,3,4,JP Nagar,9,1,Furnished,6,8,8926588
+667,2,2,Marathahalli,5,1,Semi,1,2,4777666
+2384,3,3,Marathahalli,15,0,Semi,17,18,15418007
+1477,3,3,Marathahalli,5,1,Unfurnished,3,12,10103733
+635,3,4,Whitefield,16,1,Unfurnished,7,11,5376604
+788,2,3,Marathahalli,9,2,Unfurnished,19,24,5720346
+3437,1,2,Whitefield,17,2,Semi,13,16,26121663
+1162,3,4,Koramangala,26,1,Semi,11,15,9583903
+2248,2,2,Koramangala,21,1,Furnished,17,25,21626995
+2848,3,3,JP Nagar,17,1,Semi,10,14,18902919
+1023,3,4,Bannerghatta,2,1,Semi,7,16,6300881
+3214,3,3,Koramangala,19,1,Furnished,1,10,28427139
+3366,3,4,Bannerghatta,26,2,Furnished,14,20,22715221
+1652,5,6,Bannerghatta,20,1,Furnished,8,10,12367317
+3300,4,4,Yelahanka,24,2,Semi,18,25,17774696
+977,4,5,JP Nagar,27,1,Unfurnished,19,28,7013243
+2522,4,5,Indiranagar,14,0,Unfurnished,7,13,17857418
+834,2,2,Indiranagar,14,2,Furnished,18,21,7133295
+2550,2,3,HSR Layout,3,1,Unfurnished,4,11,18609617
+1163,3,4,Yelahanka,28,1,Semi,10,15,7116080
+3185,2,2,JP Nagar,26,1,Semi,14,15,21472386
+3253,3,4,HSR Layout,8,0,Semi,7,10,24518623
+1729,2,2,HSR Layout,26,2,Semi,18,23,12118339
+2545,3,4,Yelahanka,25,0,Unfurnished,7,14,13097380
+3245,3,3,Indiranagar,18,2,Semi,18,21,23709396
+1758,3,3,JP Nagar,23,2,Semi,17,23,10866615
+3306,3,3,Indiranagar,27,2,Furnished,9,14,27379358
+2882,4,5,HSR Layout,16,1,Furnished,6,7,24227147
+846,2,2,JP Nagar,10,1,Furnished,8,14,6046099
+2417,4,4,HSR Layout,24,2,Furnished,0,8,20858592
+1731,1,1,Marathahalli,8,1,Semi,18,19,10726640
+648,5,5,Yelahanka,9,1,Unfurnished,4,6,4112403
+565,3,3,Bannerghatta,17,1,Semi,18,22,4181647
+3431,2,3,JP Nagar,19,1,Semi,0,2,20293970
+1758,2,3,JP Nagar,12,1,Semi,14,23,12028868
+1419,3,4,Bannerghatta,7,1,Semi,15,23,8242892
+941,2,3,HSR Layout,6,1,Semi,6,14,7731997
+1158,2,3,Marathahalli,16,2,Semi,11,15,7756129
+2528,3,4,Whitefield,20,1,Semi,7,12,17496910
+2580,3,4,Bannerghatta,22,2,Unfurnished,4,8,14364024
+1196,3,3,Yelahanka,14,1,Furnished,9,18,8328491
+3347,4,5,Indiranagar,19,2,Unfurnished,4,6,23049545
+537,3,3,HSR Layout,14,1,Unfurnished,16,24,4667479
+2631,3,3,Bannerghatta,0,2,Semi,4,6,16510192
+1753,1,2,Bannerghatta,24,0,Semi,14,15,9960927
+3232,3,3,JP Nagar,13,2,Semi,12,15,22434691
+2275,2,2,Indiranagar,4,0,Unfurnished,0,9,15832410
+3431,5,5,Indiranagar,10,2,Semi,10,13,31152424
+468,4,4,Yelahanka,15,2,Semi,0,9,3389392
+2993,3,4,Indiranagar,1,1,Furnished,10,17,25577898
+2500,2,3,Bannerghatta,7,1,Furnished,17,18,17182088
+1873,4,5,Whitefield,10,2,Semi,17,22,15253850
+604,3,4,Koramangala,28,1,Semi,15,24,5883362
+2573,2,3,HSR Layout,17,2,Furnished,12,15,22368250
+442,2,3,Koramangala,2,0,Unfurnished,6,15,4253192
+2306,3,4,Bannerghatta,29,0,Semi,0,5,12598460
+2558,2,3,Koramangala,25,2,Semi,15,24,22004281
+1160,4,5,Bannerghatta,0,1,Furnished,0,6,7791882
+3295,2,3,Koramangala,10,2,Unfurnished,16,25,27036395
+2542,1,1,Indiranagar,15,1,Semi,5,12,21790898
+2394,4,5,Marathahalli,17,1,Furnished,1,8,17640020
+2335,2,2,Indiranagar,29,1,Semi,16,24,18296793
+1299,3,3,Indiranagar,15,1,Unfurnished,5,12,9290500
+759,2,2,Yelahanka,22,1,Furnished,13,22,4320742
+3347,1,1,JP Nagar,9,1,Semi,17,26,23083480
+2119,3,4,JP Nagar,17,1,Semi,5,11,13037642
+680,3,3,Koramangala,5,1,Unfurnished,9,16,6202748
+2287,3,4,Bannerghatta,18,2,Semi,17,19,14722959
+1066,3,4,Yelahanka,3,1,Semi,8,17,7195490
+492,3,3,Indiranagar,26,1,Unfurnished,7,8,4275322
+1071,2,3,Yelahanka,12,1,Unfurnished,9,10,5917426
+2369,2,2,Koramangala,23,1,Furnished,16,19,21784786
+460,4,4,JP Nagar,13,2,Unfurnished,5,11,4134539
+3081,3,4,Marathahalli,2,1,Unfurnished,13,18,20223973
+1428,3,4,HSR Layout,9,0,Semi,5,7,11869680
+1889,2,2,Koramangala,5,0,Furnished,6,15,15460859
+1003,2,3,Yelahanka,0,1,Unfurnished,11,15,5208402
+1081,3,4,Marathahalli,22,2,Semi,2,6,8028769
+2981,4,5,HSR Layout,23,0,Unfurnished,13,18,23621144
+1828,3,3,Whitefield,26,2,Unfurnished,18,26,13889855
+3285,4,4,Koramangala,13,1,Unfurnished,15,19,28410586
+3092,3,4,Koramangala,7,1,Furnished,6,11,28236261
+2680,2,3,Whitefield,18,2,Unfurnished,7,11,19391900
+923,2,3,Whitefield,13,1,Unfurnished,17,23,7358858
+2793,2,3,Koramangala,9,1,Semi,12,15,24073449
+2993,2,3,Whitefield,16,0,Furnished,8,16,22822029
+2368,4,4,Indiranagar,8,0,Unfurnished,9,15,18238031
+1501,3,4,HSR Layout,28,1,Semi,8,13,12854098
+2153,3,3,HSR Layout,5,0,Unfurnished,14,16,15291172
+2236,2,3,HSR Layout,10,1,Semi,19,26,19078341
+3241,2,2,Indiranagar,24,1,Semi,1,3,24019888
+2696,2,3,Bannerghatta,6,1,Semi,12,13,16748317
+2494,2,2,Whitefield,16,0,Semi,1,8,18680275
+1544,3,4,Marathahalli,27,1,Semi,18,23,11521354
+2661,2,2,Whitefield,27,1,Unfurnished,1,2,17597299
+2686,3,3,Koramangala,0,2,Semi,2,6,24923559
+1479,1,1,JP Nagar,21,0,Unfurnished,5,9,8783687
+2797,2,2,Yelahanka,4,2,Furnished,2,9,16000237
+506,2,2,Yelahanka,8,1,Furnished,9,18,3608194
+3278,3,3,HSR Layout,17,1,Furnished,5,7,25978336
+447,3,4,Whitefield,23,1,Furnished,15,16,4315258
+736,2,2,Marathahalli,26,0,Semi,16,18,5096625
+1449,2,3,Koramangala,20,0,Furnished,18,25,14231638
+3251,3,4,Indiranagar,1,1,Unfurnished,2,8,24513610
+1680,1,2,Bannerghatta,28,1,Semi,17,21,9989478
+2455,2,3,Indiranagar,25,2,Semi,6,7,19131712
+1024,4,5,Marathahalli,10,1,Semi,8,9,7710044
+2290,3,3,Koramangala,26,0,Furnished,19,24,22610585
+1676,2,2,HSR Layout,27,2,Unfurnished,11,12,12226904
+2115,4,4,Whitefield,5,1,Semi,4,11,17982770
+3166,3,4,Koramangala,25,1,Furnished,2,3,26557208
+702,2,2,Yelahanka,7,1,Unfurnished,10,11,3735545
+1038,3,3,Bannerghatta,3,2,Semi,3,5,7290864
+455,3,3,Indiranagar,17,2,Furnished,4,7,5043177
+1125,2,2,Bannerghatta,27,1,Semi,0,1,6147577
+925,2,2,Bannerghatta,10,1,Semi,17,26,5595560
+873,2,3,Marathahalli,4,2,Unfurnished,11,19,6520505
+427,3,3,Marathahalli,14,1,Semi,12,17,3705907
+2525,2,3,Whitefield,27,0,Furnished,8,10,20444193
+764,4,5,Marathahalli,17,1,Semi,1,6,5961184
+3113,3,4,Marathahalli,1,1,Semi,4,10,21011158
+925,1,2,Koramangala,21,1,Unfurnished,12,13,7860915
+3146,3,4,Yelahanka,10,1,Unfurnished,15,19,15615577
+1735,2,2,HSR Layout,25,1,Furnished,15,24,14413462
+1282,3,3,Whitefield,24,0,Semi,2,4,10460166
+1430,3,3,Koramangala,12,2,Semi,3,8,11960842
+1426,2,3,HSR Layout,3,1,Unfurnished,10,11,10552963
+2046,3,3,Bannerghatta,21,1,Semi,13,17,12551316
+1318,2,2,Koramangala,6,1,Furnished,2,6,12151682
+3197,1,2,JP Nagar,28,1,Semi,15,21,19935660
+2810,2,3,Koramangala,10,0,Unfurnished,14,23,21117636
+2174,2,3,Marathahalli,21,0,Semi,9,12,14952640
+1931,5,6,HSR Layout,23,2,Furnished,8,17,17736965
+3253,2,2,Whitefield,3,2,Semi,10,16,24853309
+3186,2,3,Whitefield,27,1,Furnished,15,22,22849588
+2306,3,4,HSR Layout,14,0,Semi,9,11,18679068
+3486,1,1,Marathahalli,0,1,Furnished,16,22,27364331
+1615,5,5,Indiranagar,22,2,Semi,18,24,14484195
+2054,3,4,Koramangala,2,2,Unfurnished,1,3,17315677
+884,3,3,Marathahalli,13,0,Semi,1,3,6628562
+2475,2,3,JP Nagar,5,0,Unfurnished,5,7,15998760
+1113,2,3,Yelahanka,17,2,Furnished,18,19,7693834
+1462,2,2,Bannerghatta,24,1,Furnished,7,12,8631913
+2376,4,4,HSR Layout,0,1,Semi,2,10,19005232
+1696,1,2,Yelahanka,5,0,Semi,13,15,9266363
+1654,2,3,Koramangala,5,1,Unfurnished,15,20,13061312
+2533,5,6,Whitefield,20,2,Furnished,0,8,19588547
+525,3,3,Bannerghatta,15,2,Semi,2,7,3949807
+3259,2,3,Yelahanka,28,1,Unfurnished,17,19,14993474
+936,2,3,Indiranagar,4,1,Semi,8,11,8271062
+2592,5,6,Yelahanka,16,0,Unfurnished,5,11,14444381
+2472,1,2,JP Nagar,9,1,Semi,0,5,14809429
+2003,3,4,Whitefield,27,1,Semi,9,13,16354063
+466,3,3,HSR Layout,20,1,Unfurnished,5,9,4274843
+632,2,3,Koramangala,17,1,Furnished,11,16,6260469
+2556,3,4,HSR Layout,6,1,Unfurnished,3,5,18377519
+1569,1,2,Bannerghatta,2,0,Unfurnished,12,21,8171077
+2558,2,3,Koramangala,12,1,Unfurnished,16,18,20812914
+2675,3,3,Marathahalli,14,0,Furnished,7,9,18217898
+510,4,4,Indiranagar,19,0,Semi,19,28,5571159
+1893,3,3,Marathahalli,18,2,Semi,2,5,14091886
+2481,3,4,Marathahalli,2,1,Unfurnished,11,18,15287195
+1022,2,3,HSR Layout,3,1,Unfurnished,6,10,8487004
+3195,1,1,Bannerghatta,4,2,Semi,11,17,16746608
+3042,2,2,Indiranagar,0,2,Furnished,1,5,28407074
+2872,2,2,Yelahanka,3,1,Furnished,13,20,15902502
+3060,2,3,Koramangala,11,2,Unfurnished,4,5,24237297
+1941,2,3,Koramangala,27,1,Semi,8,11,15292462
+3139,2,2,JP Nagar,26,1,Furnished,10,13,22859571
+1705,2,2,Whitefield,23,1,Semi,4,5,12579390
+2161,3,3,JP Nagar,9,1,Furnished,2,8,14295537
+2375,4,5,Yelahanka,22,1,Unfurnished,16,25,12908969
+2762,2,3,JP Nagar,24,1,Furnished,1,9,18568245
+1276,4,5,Koramangala,20,0,Furnished,0,7,12799965
+2389,4,4,HSR Layout,28,1,Furnished,6,14,21771709
+1712,2,2,Marathahalli,25,0,Semi,13,19,11350927
+1860,3,4,Bannerghatta,19,1,Semi,4,13,10767488
+3109,3,3,Marathahalli,23,1,Furnished,18,21,20535682
