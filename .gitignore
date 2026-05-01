@@ -1,4 +1,7 @@
 # .gitignore
+venv/
+env/
+.venv/
 house_env/
 __pycache__/
 *.pyc
