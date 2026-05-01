@@ -47,16 +47,22 @@ buyers, sellers, banks, and investors to make data-driven decisions.
 ## 📈 Screenshots
 
 ### Price Distribution
-![price distribution](images/price_distribution.png)
+![price distribution](outputs/plots/price_distribution.png)
 
 ### Correlation Heatmap
-![heatmap](images/correlation_heatmap.png)
+![heatmap](outputs/plots/correlation_heatmap.png)
 
 ### Actual vs Predicted
-![actual vs predicted](images/actual_vs_predicted.png)
+![actual vs Predicted](outputs/plots/actual_vs_predicted.png)
 
 ### Feature Importance
-![feature importance](images/feature_importance.png)
+![feature importance](outputs/plots/feature_importance.png)
+
+## Dashboard outputs 
+![](images/web1.png)
+
+![](images/web2.png)
+
 
 ## 🚀 How to Run
 
